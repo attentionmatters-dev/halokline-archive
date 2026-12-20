@@ -1,6 +1,6 @@
 # Shared building blocks
 
-Halokline adopts the shared engineering baseline of [fruehlux](https://github.com/kemperfekt/fruehlux/blob/main/docs/factory.md) ([fruehlux ADR-0016](https://github.com/kemperfekt/fruehlux/blob/main/docs/architecture/adr/0016-quality-baseline-across-projects.md)). This list records where each building block comes from and whether it still matches its origin. Check it before changing a building block listed here, and update it in the same pull request.
+Halokline uses the shared building blocks of the software factory, which since 2026-12-20 lives in the private umbrella repository Attention-Matters (its ADR-0001 supersedes [fruehlux ADR-0012](https://github.com/kemperfekt/fruehlux/blob/main/docs/architecture/adr/0012-shared-building-blocks.md)). The engineering baseline follows [fruehlux ADR-0016](https://github.com/kemperfekt/fruehlux/blob/main/docs/architecture/adr/0016-quality-baseline-across-projects.md); the scripts and their tests keep their reference implementation in [fruehlux](https://github.com/kemperfekt/fruehlux/blob/main/docs/factory.md). This list records where each building block comes from and whether it still matches its origin. Check it before changing a building block listed here, and update it in the same pull request.
 
 **Status:** *same* (identical to the origin), *adapted* (same principle, project-specific content), *diverging* (deliberately different), *pending* (not built yet).
 
