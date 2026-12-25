@@ -1,0 +1,8 @@
+[
+  {
+    "id": "example",
+    "description": "Ein Sportverein mit 20 Beschäftigten stellt einen gekauften Chatbot auf seine Website, der Fragen zu Kursen beantwortet.",
+    "required": ["X1", "X2", "X3"],
+    "disputed": []
+  }
+]

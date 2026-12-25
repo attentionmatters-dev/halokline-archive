@@ -15,15 +15,15 @@ Halokline uses the shared building blocks of the software factory, which since 2
 | Working agreement and hard rules | `CLAUDE.md` | fruehlux | adapted | Hard rules are research-specific (no claims without evidence, no paid resources, no restricted data); the owner merges every pull request; no ADR gate for every decision, only for consequential ones. |
 | Keeping sessions small | `CLAUDE.md` | fruehlux | same | – |
 | Workflow, Definition of Ready and Definition of Done | `CONTRIBUTING.md`, `.github/pull_request_template.md` | Klarflux via fruehlux | adapted | Research Ready and Done (hypothesis, evaluation method, recorded configuration and provenance, negative results kept), outcome-oriented increments without a fixed cadence, learning review; the owner merges every pull request. |
-| Single check entry point | `tools/check.sh` | fruehlux | adapted | Only action pins, file size and commit hygiene so far; code, dependency and evaluation checks join with the first code (#2). |
+| Single check entry point | `tools/check.sh` | fruehlux | adapted | Action pins, file size, commit hygiene and the tests of the experiments; lint and dependency checks are missing (#2). |
 | Quality goals | `docs/quality.md`, `CONTRIBUTING.md`, pull request template | fruehlux ADR-0016 | adapted | Research-specific goals Q1 to Q5. |
 | File-size check (300 lines) | `tools/check_file_size.py`, `tools/check.sh` | fruehlux | adapted | No exceptions yet. Tests stay in fruehlux. |
 | Dependency updates | `.github/dependabot.yml` | fruehlux, ADR-0016 | adapted | GitHub Actions only until the repository has dependencies; no automatic merge. |
 | Actions pinned to commit SHAs, minimal workflow permissions | `.github/workflows/*.yml`, `tools/check_action_pins.py`, `tools/check.sh` | fruehlux | same | Checkouts do not persist credentials. Tests stay in fruehlux. |
 | Secret scan | `.github/workflows/ci.yml`, job *Secret scan* (gitleaks) | sites, DogBot | same | – |
 | Branch protection ruleset | `.github/rulesets/protect-main.json`, `.github/rulesets/README.md` | sites | same | Required checks *Checks*, *Commit hygiene* and *Secret scan*. |
-| Dependency scan, local hooks, pinned check tools | – | fruehlux | pending | No code or dependencies yet; added with the first experiment's code. |
-| Evaluation smoke and full evaluation | – | DogBot, Klarflux | pending | Method follows the first research project (#20). |
+| Dependency scan, local hooks, pinned check tools | – | fruehlux | pending | The first code uses the standard library only; added with the first dependency. |
+| Evaluation smoke and full evaluation | – | DogBot, Klarflux | pending | Rules and program for step 1 exist (`experiments/step1/`); no evaluation has run yet (#22). |
 | IaC and GitOps | – | fruehlux | pending | Not relevant for local research yet. |
 | Learning gate and teach-back | `CONTRIBUTING.md` | Halokline | – | New, experimental; pilot #5. |
 

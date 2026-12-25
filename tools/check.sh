@@ -4,8 +4,7 @@
 # Usage: tools/check.sh [revision-range]
 # The commit hygiene check covers the given range, by default origin/main..HEAD
 # when origin/main exists. Secret scanning (gitleaks) runs in CI only.
-# Checks for code, dependencies and evaluations join here once the first
-# experiment brings code (#2).
+# Checks for dependencies join here once the repository has any (#2).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -14,6 +13,9 @@ python3 tools/check_action_pins.py
 
 echo "== Source files within 300 lines"
 python3 tools/check_file_size.py
+
+echo "== Tests of the experiments"
+python3 -m unittest discover -s experiments/step1/tests
 
 range="${1:-}"
 if [ -z "$range" ] && git rev-parse --verify --quiet origin/main >/dev/null; then
