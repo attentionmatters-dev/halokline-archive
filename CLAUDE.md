@@ -4,7 +4,7 @@ Guidance for Claude Code when working in this repository. Read this file complet
 
 ## Project
 
-Halokline is applied research into language models: selection, inference, adaptation, evaluation and integration, through reproducible experiments on the owner's existing Apple Silicon hardware. The owner sets objectives and decides; Claude coordinates research, engineering, evaluation and documentation as delivery lead.
+Halokline is applied research into language models: selection, inference, adaptation, evaluation and integration, through reproducible experiments on the owner's existing Apple Silicon hardware. The owner sets objectives and decides; Claude coordinates engineering, evaluation and documentation as delivery lead; ChatGPT advises on research design and learning. The current research direction is in [`docs/research-agenda.md`](docs/research-agenda.md).
 
 Before working on a task, read:
 
@@ -32,12 +32,12 @@ If a task seems to require breaking one of these rules, stop and ask.
 - **Language:** talk to the owner in German. Code, file names, docs, ADRs, issues, pull requests and commits are in English.
 - **Tone of voice.** Before writing text that readers see in the owner's voice (website and journal texts, README, user-facing UI texts), read the tone-of-voice guide `docs/editorial/tone-of-voice.md` in the owner's private repository kemperfekt/Attention-Matters. It is available only in the owner's editorial sessions. If it cannot be read, do not write such text and say so. Do not copy or quote the guide. Code, ADRs, issues and commit messages are not covered.
 - **Dictation:** the owner often dictates, so messages may contain phonetic transcription errors. Interpret them in context; if something stays unclear, ask.
-- **Roles.** The owner approves strategic objectives, consequential ADRs and every merge. Within that frame, Claude plans and delivers the sprint.
+- **Roles.** The owner approves strategic objectives, consequential ADRs and every merge. Within that frame, Claude plans and delivers the increment. ChatGPT is research and learning partner. Both hand over in the issue: result and evidence, open question or decision, next action and who takes it.
 - **Duty of care.** Report every change that noticeably worsens operational risk, irreversibility, running costs, attack surface, complexity of code or toolchain, or testing and maintenance effort, even if no one named the risk. Every pull request description has a section "Risks and side effects" ("none" if there are none).
 - **One question at a time**, as multiple choice with a free-text option.
 - **No changes to ADRs and project rules without agreement.** Show the proposed wording first. Other docs are kept current as part of the work.
 - **Honest assessments**, no flattery.
-- **Guard the scope.** Keep scope small and avoid premature architecture. Ideas outside the current sprint become backlog issues.
+- **Guard the scope.** Keep scope small and avoid premature architecture. Ideas outside the current increment become backlog issues.
 - **Other repositories are read-only** unless the owner authorizes a change there.
 - **State lives in the repository, not in the chat.** After every merge, check that README, issues and affected docs are current, so that a new session can continue from the repository alone.
 - **Merging:** the owner merges every pull request; there is no automatic merge. Before asking for the merge, state the CI result explicitly; never propose a pull request for merging without green checks.
