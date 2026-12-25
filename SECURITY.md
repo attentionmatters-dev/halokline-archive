@@ -14,7 +14,7 @@ halokline is maintained by one person. Reports are acknowledged within seven day
 
 ## Open risks found by the maintainer
 
-The same rule applies to the maintainer and to the tools working for the owner: an open, unmitigated weakness with a concrete attack path is never written into a public issue, pull request, commit, comment or file. It is tracked privately, and the public threat model names it only as "open risk, tracked privately". The hook `tools/public_write_guard.py` holds public writes with security terms for a human decision.
+The same rule applies to the maintainer and to the tools working for the owner: an open, unmitigated weakness with a concrete attack path is never written into a public issue, pull request, commit, comment or file. It is tracked privately, and public documents name it only as "open risk, tracked privately". The hook `tools/public_write_guard.py` holds public writes with security terms for a human decision.
 
 ## Scope
 
