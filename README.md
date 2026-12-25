@@ -14,7 +14,7 @@ For some technical points, it hands out automated checks (policy as code) that a
 
 | Scenario | Question | Status |
 | --- | --- | --- |
-| Models without documents | How much do language models already know, and how often are they wrong? | Next |
+| Models without documents | How much do language models already know, and how often are they wrong? | In preparation |
 | Retrieval-augmented generation (RAG) | When does looking things up beat reading the full text? | Planned |
 | Self-hosted model | What does running an open model yourself cost in quality and time? | Planned |
 | Fine-tuning | Does a small model learn to write checks that pass tests it has never seen? | Planned |
@@ -30,7 +30,7 @@ Halokline is a learning and research project and gives no legal advice. It does 
 
 I set the goals and decide, and Claude does the engineering. Every change goes through a pull request with automated checks.
 
-- [Project plan](docs/project-plan.md) and [research agenda](docs/research-agenda.md)
+- [Current status](docs/status.md), [project plan](docs/project-plan.md) and [research agenda](docs/research-agenda.md)
 - [Hypotheses](docs/hypotheses.md) and [quality goals](docs/quality.md)
 - [Contribution guide](CONTRIBUTING.md), [agent instructions](CLAUDE.md) and [shared building blocks](docs/factory.md)
 
