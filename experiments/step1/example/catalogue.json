@@ -1,0 +1,5 @@
+{
+  "X1": {"question": "Schulung: Wie unterstützen wir die KI-Kompetenz der Beschäftigten?", "kind": "duty", "source": "KI-VO Art. 4"},
+  "X2": {"question": "Information: Wie erfahren Betroffene, was mit ihren Daten geschieht?", "kind": "duty", "source": "DSGVO Art. 13"},
+  "X3": {"question": "Spielregeln: Wissen alle, was erlaubt ist?", "kind": "recommendation", "source": ""}
+}

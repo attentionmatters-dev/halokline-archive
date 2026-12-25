@@ -1,0 +1,24 @@
+{
+  "limit_usd": 0,
+  "runs": 3,
+  "models": [
+    {
+      "name": "local-model",
+      "provider": "local",
+      "base_url": "http://localhost:11434/v1",
+      "usd_per_million_input": 0,
+      "usd_per_million_output": 0,
+      "max_output_tokens": 4000
+    }
+  ],
+  "judges": [
+    {
+      "name": "judge-model",
+      "provider": "other",
+      "base_url": "http://localhost:11435/v1",
+      "usd_per_million_input": 0,
+      "usd_per_million_output": 0,
+      "max_output_tokens": 4000
+    }
+  ]
+}

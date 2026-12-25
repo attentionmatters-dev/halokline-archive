@@ -16,3 +16,7 @@ __pycache__/
 # Scratch files
 tmp/
 *.log
+
+# Unpublished cases and raw results of the experiments
+experiments/*/data/
+experiments/*/output/
