@@ -23,7 +23,7 @@ Halokline uses the shared building blocks of the software factory, which since 2
 | Secret scan | `.github/workflows/ci.yml`, job *Secret scan* (gitleaks) | sites, DogBot | same | – |
 | Branch protection ruleset | `.github/rulesets/protect-main.json`, `.github/rulesets/README.md` | sites | same | Required checks *Checks*, *Commit hygiene* and *Secret scan*. |
 | Dependency scan, local hooks, pinned check tools | – | fruehlux | pending | No code or dependencies yet; added with the first experiment's code. |
-| Evaluation smoke and full evaluation | – | DogBot, Klarflux | pending | Method follows the first research project (#18). |
+| Evaluation smoke and full evaluation | – | DogBot, Klarflux | pending | Method follows the first research project (#20). |
 | IaC and GitOps | – | fruehlux | pending | Not relevant for local research yet. |
 | Learning gate and teach-back | `CONTRIBUTING.md` | Halokline | – | New, experimental; pilot #5. |
 
