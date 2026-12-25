@@ -30,7 +30,7 @@ If a task seems to require breaking one of these rules, stop and ask.
 ## Working agreement
 
 - **Language:** talk to the owner in German. Code, file names, docs, ADRs, issues, pull requests and commits are in English.
-- **Tone of voice.** Before writing text that readers see in the owner's voice (website and journal texts, README, user-facing UI texts), read the tone-of-voice guide: https://raw.githubusercontent.com/kemperfekt/sites/main/docs/tone-of-voice.md. It lives only in kemperfekt/sites; do not copy it. Code, ADRs, issues and commit messages are not covered.
+- **Tone of voice.** Before writing text that readers see in the owner's voice (website and journal texts, README, user-facing UI texts), read the tone-of-voice guide `docs/editorial/tone-of-voice.md` in the owner's private repository kemperfekt/Attention-Matters. It is available only in the owner's editorial sessions. If it cannot be read, do not write such text and say so. Do not copy or quote the guide. Code, ADRs, issues and commit messages are not covered.
 - **Dictation:** the owner often dictates, so messages may contain phonetic transcription errors. Interpret them in context; if something stays unclear, ask.
 - **Roles.** The owner approves strategic objectives, consequential ADRs and every merge. Within that frame, Claude plans and delivers the sprint.
 - **Duty of care.** Report every change that noticeably worsens operational risk, irreversibility, running costs, attack surface, complexity of code or toolchain, or testing and maintenance effort, even if no one named the risk. Every pull request description has a section "Risks and side effects" ("none" if there are none).
