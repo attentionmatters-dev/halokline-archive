@@ -20,3 +20,6 @@ Governance and the shared CI baseline are in place (commit hygiene, pull request
 - [Quality strategy](docs/quality.md)
 - [Research agenda](docs/research-agenda.md)
 - [Hypotheses](docs/hypotheses.md)
+
+## License
+MIT, see [LICENSE](LICENSE).
